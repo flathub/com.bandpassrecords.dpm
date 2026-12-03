@@ -50,8 +50,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/bandpassrecords/daw-project-manager.git
-        tag: v3.0.1
-        commit: 6d5d82ac352ddb83212e1240612e24a252d03d5c
+        tag: v3.5.0
+        commit: af4feaa17080a808d456ada40b26ba889d1b172f
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
